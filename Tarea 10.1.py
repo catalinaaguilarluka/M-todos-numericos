@@ -79,3 +79,7 @@ for i in range(len(angulos)):
 
 plt.tight_layout()
 plt.show()
+
+
+# Nota: 7.0
+# Base: 1/1; funcionamiento: 4/4; comentarios: 1/1; claridad: 1/1.
